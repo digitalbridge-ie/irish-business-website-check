@@ -24,6 +24,8 @@ The plugin is a set of written instructions. It has no code, no tracking and no 
 
 To do a check, Claude uses its own web tools to open the public pages of the website you name, search the web, and read official grant pages. It never signs in, fills in a form or places an order.
 
+The full details are in [PRIVACY.md](PRIVACY.md).
+
 ## Good to know
 
 - Claude needs web access switched on.

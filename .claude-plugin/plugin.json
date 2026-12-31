@@ -1,0 +1,29 @@
+{
+  "name": "digital-bridge-website-check",
+  "displayName": "Irish Business Website Check",
+  "version": "1.0.0",
+  "description": "Checks an Irish business website in plain English: what is costing it customers, whether AI assistants could recommend it, and which Irish grants might help pay for the next step.",
+  "author": {
+    "name": "Digital Bridge",
+    "email": "info@digitalbridge.ie",
+    "url": "https://digitalbridge.ie/"
+  },
+  "homepage": "https://digitalbridge.ie/",
+  "repository": "https://github.com/digitalbridge-ie/irish-business-website-check",
+  "documentationUrl": "https://github.com/digitalbridge-ie/irish-business-website-check#readme",
+  "supportUrl": "https://digitalbridge.ie/contact",
+  "privacyPolicyUrl": "https://digitalbridge.ie/legal/privacy-policy",
+  "termsOfServiceUrl": "https://digitalbridge.ie/legal/terms-and-conditions",
+  "license": "MIT",
+  "icon": "./icon.png",
+  "keywords": [
+    "ireland",
+    "small-business",
+    "website-audit",
+    "seo",
+    "ai-search",
+    "geo",
+    "local-seo",
+    "grants"
+  ]
+}

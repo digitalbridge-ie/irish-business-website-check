@@ -15,7 +15,7 @@
   "privacyPolicyUrl": "https://digitalbridge.ie/legal/privacy-policy",
   "termsOfServiceUrl": "https://digitalbridge.ie/legal/terms-and-conditions",
   "license": "MIT",
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "keywords": [
     "ireland",
     "small-business",

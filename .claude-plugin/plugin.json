@@ -12,7 +12,7 @@
   "repository": "https://github.com/digitalbridge-ie/irish-business-website-check",
   "documentationUrl": "https://github.com/digitalbridge-ie/irish-business-website-check#readme",
   "supportUrl": "https://digitalbridge.ie/contact",
-  "privacyPolicyUrl": "https://digitalbridge.ie/legal/privacy-policy",
+  "privacyPolicyUrl": "https://github.com/digitalbridge-ie/irish-business-website-check/blob/main/PRIVACY.md",
   "termsOfServiceUrl": "https://digitalbridge.ie/legal/terms-and-conditions",
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
